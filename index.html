@@ -3,27 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dhan App - Home & Upsurge Learning Ecosystem</title>
-  <!-- Google Fonts: Inter & Outfit for modern fintech typography -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-  <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <title>Dhan App - Home with Upsurge Learning Ecosystem</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --dhan-green: #00D09C;
       --dhan-dark-green: #00A37A;
-      --dhan-light-green: #E8FAF4;
+      --dhan-light-green: #E6FAF3;
       --dhan-red: #EB5757;
-      --dhan-light-red: #FDF2F2;
+      --dhan-light-red: #FEE2E2;
       --text-main: #111827;
       --text-muted: #6B7280;
       --text-light: #9CA3AF;
       --bg-page: #F8FAFC;
       --bg-card: #FFFFFF;
-      --border-color: #E5E7EB;
+      --border-color: #E2E8F0;
       --accent-yellow: #FFB800;
       --accent-orange: #FF7A00;
-      --upsurge-brand: #0A8462;
+      --upsurge-bg: #053D2E;
+      --upsurge-text: #00D09C;
     }
 
     * {
@@ -40,11 +38,11 @@
       justify-content: center;
       align-items: center;
       min-height: 100vh;
-      padding: 20px 0;
-      overflow-x: hidden;
+      margin: 0;
+      padding: 16px 0;
     }
 
-    /* Device Container */
+    /* Device Mockup Wrapper */
     .phone-container {
       width: 412px;
       height: 892px;
@@ -64,14 +62,10 @@
       left: 50%;
       transform: translateX(-50%);
       width: 110px;
-      height: 30px;
+      height: 28px;
       background-color: #000000;
       border-radius: 20px;
       z-index: 100;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 12px;
     }
 
     /* Status Bar */
@@ -79,7 +73,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 13px 24px 6px 24px;
+      padding: 14px 24px 6px 24px;
       font-size: 14px;
       font-weight: 600;
       color: #000000;
@@ -108,11 +102,11 @@
       font-weight: 700;
     }
 
-    /* Scrollable App Body */
+    /* Scrollable Content */
     .app-content {
       flex: 1;
       overflow-y: auto;
-      padding-bottom: 96px; /* Spacing for bottom bar */
+      padding-bottom: 84px;
       background-color: #F8FAFC;
     }
 
@@ -120,7 +114,7 @@
       display: none;
     }
 
-    /* App Header */
+    /* Header */
     .app-header {
       background-color: var(--bg-card);
       padding: 12px 18px 8px 18px;
@@ -130,7 +124,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
     }
 
     .user-info {
@@ -140,8 +134,8 @@
     }
 
     .avatar-circle {
-      width: 42px;
-      height: 42px;
+      width: 40px;
+      height: 40px;
       border-radius: 50%;
       background-color: #10B981;
       display: flex;
@@ -150,7 +144,7 @@
       color: white;
       font-size: 18px;
       font-weight: 600;
-      border: 2px solid #E8FAF4;
+      border: 2px solid #E6FAF3;
     }
 
     .hello-text {
@@ -180,23 +174,9 @@
       display: flex;
       align-items: center;
       gap: 16px;
-      color: #374151;
+      font-size: 18px;
     }
 
-    .icon-btn {
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: #374151;
-      transition: opacity 0.2s;
-    }
-
-    .icon-btn:hover {
-      opacity: 0.7;
-    }
-
-    /* Sub Navigation Tabs */
     .nav-tabs {
       display: flex;
       gap: 20px;
@@ -235,7 +215,7 @@
       border-radius: 2px;
     }
 
-    /* Ticker Banner */
+    /* Market Ribbon */
     .ticker-banner {
       display: flex;
       justify-content: space-between;
@@ -286,7 +266,7 @@
       border-radius: 50%;
     }
 
-    /* KYC Roadmap Card */
+    /* KYC Progress Card */
     .section-container {
       padding: 14px 16px;
     }
@@ -296,7 +276,6 @@
       border-radius: 16px;
       padding: 14px 16px;
       border: 1px solid #E2E8F0;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.03);
     }
 
     .welcome-header {
@@ -391,7 +370,7 @@
       font-size: 13px;
     }
 
-    /* Section Title */
+    /* Grid Categories */
     .section-title {
       font-size: 15px;
       font-weight: 700;
@@ -399,7 +378,6 @@
       margin-bottom: 12px;
     }
 
-    /* Grid Categories (Invest / Trade) */
     .grid-container {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -421,12 +399,8 @@
     }
 
     .grid-icon {
-      width: 36px;
-      height: 36px;
-      margin-bottom: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 6px;
     }
 
     .grid-label {
@@ -435,7 +409,7 @@
       color: #334155;
     }
 
-    /* Live Banner */
+    /* Live Banners */
     .live-banner {
       background-color: var(--bg-card);
       border: 1px solid #E2E8F0;
@@ -492,7 +466,7 @@
       border-radius: 6px;
     }
 
-    /* More on Markets with New Upsurge Card */
+    /* More on Markets */
     .horizontal-scroll {
       display: flex;
       gap: 8px;
@@ -512,7 +486,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-width: 110px;
+      min-width: 100px;
       cursor: pointer;
       gap: 6px;
       flex-shrink: 0;
@@ -527,11 +501,11 @@
       color: #1E293B;
     }
 
-    /* New Featured Upsurge Learning Card */
+    /* New Feature Card */
     .upsurge-market-card {
-      border: 1px solid #BEE3D6;
+      border: 1.5px solid #00D09C;
       background: linear-gradient(135deg, #FFFFFF 0%, #F0FDF4 100%);
-      min-width: 175px;
+      min-width: 185px;
       position: relative;
     }
 
@@ -543,13 +517,13 @@
       color: #000;
       font-size: 8px;
       font-weight: 800;
-      padding: 1px 5px;
+      padding: 2px 6px;
       border-radius: 4px;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
 
-    /* Quick Access Section */
+    /* Quick Access */
     .quick-access-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -564,7 +538,7 @@
       cursor: pointer;
     }
 
-    /* Promos Carousel */
+    /* Carousel */
     .carousel-container {
       position: relative;
       margin-top: 6px;
@@ -573,20 +547,16 @@
     }
 
     .carousel-slide {
-      background: linear-gradient(135deg, #094738 0%, #052E24 100%);
+      background: linear-gradient(135deg, #053D2E 0%, #031F17 100%);
       color: white;
       padding: 16px;
       border-radius: 16px;
       position: relative;
-      min-height: 140px;
+      min-height: 142px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       cursor: pointer;
-    }
-
-    .carousel-slide.upsurge-banner {
-      background: linear-gradient(135deg, #053D2E 0%, #031F17 100%);
       border: 1.5px solid #00D09C;
       overflow: hidden;
     }
@@ -602,16 +572,17 @@
       font-weight: 700;
       letter-spacing: 0.5px;
       color: #00D09C;
+      width: fit-content;
     }
 
     .carousel-content {
       z-index: 2;
-      max-width: 65%;
+      max-width: 62%;
       margin-top: 8px;
     }
 
     .carousel-title {
-      font-size: 16px;
+      font-size: 15px;
       font-weight: 800;
       color: #FFFFFF;
       line-height: 1.25;
@@ -639,11 +610,10 @@
 
     .carousel-graphic {
       position: absolute;
-      right: 10px;
+      right: 8px;
       bottom: 8px;
-      width: 120px;
-      height: 120px;
-      opacity: 0.95;
+      font-size: 64px;
+      opacity: 0.85;
     }
 
     .carousel-dots {
@@ -666,10 +636,10 @@
       border-radius: 3px;
     }
 
-    /* Footer Tagline */
+    /* Tagline */
     .app-footer-tagline {
       text-align: center;
-      padding: 24px 0 32px 0;
+      padding: 24px 0 28px 0;
       color: #94A3B8;
     }
 
@@ -687,7 +657,7 @@
       margin-top: 4px;
     }
 
-    /* Bottom Navigation Bar with Curved Dhan Icon */
+    /* Navigation Bar */
     .bottom-nav {
       position: absolute;
       bottom: 0;
@@ -720,12 +690,15 @@
       font-weight: 700;
     }
 
-    /* Curved Center Button Container */
+    .nav-icon {
+      font-size: 20px;
+    }
+
     .center-btn-container {
       position: relative;
-      top: -18px;
-      width: 64px;
-      height: 64px;
+      top: -16px;
+      width: 60px;
+      height: 60px;
       background-color: #FFFFFF;
       border-radius: 50%;
       box-shadow: 0 -4px 10px rgba(0,0,0,0.06);
@@ -736,21 +709,20 @@
     }
 
     .center-btn {
-      width: 52px;
-      height: 52px;
+      width: 48px;
+      height: 48px;
       background: linear-gradient(135deg, #F8FAFC 0%, #E2E8F0 100%);
       border: 1px solid #CBD5E1;
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+      font-size: 18px;
       font-weight: 700;
       color: #64748B;
-      cursor: pointer;
     }
 
-    /* Interactive Bottom Onboarding Sheet / Modal */
+    /* Onboarding Modal Overlay */
     .onboarding-overlay {
       position: absolute;
       top: 0;
@@ -762,30 +734,16 @@
       display: none;
       justify-content: flex-end;
       flex-direction: column;
-      opacity: 0;
-      transition: opacity 0.3s ease;
-    }
-
-    .onboarding-overlay.active {
-      display: flex;
-      opacity: 1;
     }
 
     .onboarding-sheet {
       background-color: #FFFFFF;
       border-radius: 24px 24px 0 0;
       width: 100%;
-      max-height: 85%;
-      padding: 20px 18px 32px 18px;
+      padding: 20px 18px 24px 18px;
       box-shadow: 0 -10px 25px rgba(0,0,0,0.15);
-      transform: translateY(100%);
-      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
       display: flex;
       flex-direction: column;
-    }
-
-    .onboarding-overlay.active .onboarding-sheet {
-      transform: translateY(0);
     }
 
     .sheet-handle {
@@ -794,7 +752,6 @@
       background-color: #CBD5E1;
       border-radius: 2px;
       margin: 0 auto 16px auto;
-      cursor: pointer;
     }
 
     .sheet-header {
@@ -810,6 +767,15 @@
       gap: 8px;
     }
 
+    .upsurge-logo-box {
+      background-color: #053D2E;
+      color: #00D09C;
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
     .sheet-close-btn {
       width: 28px;
       height: 28px;
@@ -819,21 +785,9 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
       color: #64748B;
-    }
-
-    .upsurge-logo-box {
-      background-color: #053D2E;
-      color: white;
-      padding: 4px 8px;
-      border-radius: 8px;
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    .sheet-body {
-      overflow-y: auto;
-      flex: 1;
     }
 
     .feature-tagline {
@@ -846,7 +800,7 @@
     .feature-sub {
       font-size: 13px;
       color: #64748B;
-      margin-bottom: 20px;
+      margin-bottom: 16px;
     }
 
     .upsurge-perk-card {
@@ -868,6 +822,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      font-size: 18px;
       flex-shrink: 0;
     }
 
@@ -897,12 +852,7 @@
       border-radius: 12px;
       border: none;
       cursor: pointer;
-      margin-top: 16px;
-      transition: background-color 0.2s;
-    }
-
-    .onboard-action-btn:hover {
-      background-color: #00B88F;
+      margin-top: 12px;
     }
 
     .secondary-action-btn {
@@ -932,18 +882,18 @@
     <div class="status-bar">
       <div>10:55</div>
       <div class="right-icons">
-        <i data-lucide="wifi" style="width: 14px; height: 14px;"></i>
+        <span>📶</span>
         <div class="battery-box">
           <span class="battery-level">80</span>
-          <i data-lucide="battery" style="width: 14px; height: 14px; color: #10B981;"></i>
+          <span>🔋</span>
         </div>
       </div>
     </div>
 
-    <!-- Scrollable App Content -->
+    <!-- Scrollable Content -->
     <div class="app-content">
       
-      <!-- App Header -->
+      <!-- Header -->
       <div class="app-header">
         <div class="user-profile-row">
           <div class="user-info">
@@ -954,9 +904,9 @@
             </div>
           </div>
           <div class="header-actions">
-            <div class="icon-btn"><i data-lucide="radio" style="width: 20px; height: 20px; color: #94A3B8;"></i></div>
-            <div class="icon-btn"><i data-lucide="bell" style="width: 20px; height: 20px;"></i></div>
-            <div class="icon-btn"><i data-lucide="search" style="width: 20px; height: 20px;"></i></div>
+            <span>📶</span>
+            <span>🔔</span>
+            <span>🔍</span>
           </div>
         </div>
 
@@ -975,7 +925,7 @@
         <div class="ticker-left">
           <span class="ticker-name">Nifty 50</span>
           <span class="ticker-val">25,666.70</span>
-          <span class="ticker-change">-233.90 (-0.90%) <i data-lucide="trending-down" style="display: inline; width: 13px; height: 13px; vertical-align: middle; color: var(--dhan-red);"></i></span>
+          <span class="ticker-change">-233.90 (-0.90%) 📉</span>
         </div>
         <div class="ticker-right">
           <span class="dot-closed"></span>
@@ -983,19 +933,18 @@
         </div>
       </div>
 
-      <!-- Section: KYC & Onboarding -->
+      <!-- KYC Road -->
       <div class="section-container">
         <div class="kyc-card">
           <div class="welcome-header">
             <span class="welcome-pill">
-              <i data-lucide="check-circle-2" style="width: 16px; height: 16px;"></i>
-              Welcome to Dhan. Let's get you started!
+              ✅ Welcome to Dhan. Let's get you started!
             </span>
             <span>🎉</span>
           </div>
           <div class="kyc-step-row">
             <div class="kyc-step-connector">
-              <div class="step-dot"><i data-lucide="flag" style="width: 10px; height: 10px;"></i></div>
+              <div class="step-dot">⛳</div>
               <div class="step-line"></div>
             </div>
             <div class="step-content">
@@ -1007,176 +956,11 @@
             </div>
           </div>
           <div class="kyc-footer-step">
-            <div class="step-dot pending"><i data-lucide="check" style="width: 10px; height: 10px; color: #94A3B8;"></i></div>
+            <div class="step-dot pending">✔</div>
             <span>You're ready to explore the markets with Dhan!</span>
           </div>
         </div>
       </div>
 
-      <!-- Section: Invest / Trade on Stock Exchanges -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="section-title">Invest / Trade on Stock Exchanges</div>
-        <div class="grid-container">
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/pie-chart.png" width="30" alt="Stocks"></div>
-            <div class="grid-label">Stocks</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/layers.png" width="30" alt="Options"></div>
-            <div class="grid-label">Options</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/candlestick-chart.png" width="30" alt="Futures"></div>
-            <div class="grid-label">Futures</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/gold-bars.png" width="30" alt="Commodities"></div>
-            <div class="grid-label">Commodities</div>
-          </div>
-        </div>
-
-        <!-- Live MCX Banner -->
-        <div class="live-banner">
-          <div class="live-banner-left">
-            <img src="https://img.icons8.com/color/48/gold-ingots.png" width="24" alt="Gold">
-            <div>
-              <div style="font-size: 13px; font-weight: 700; color: #1E293B; display: flex; align-items: center; gap: 6px;">
-                Commodity Market is Live! <span class="live-badge"><span style="width: 5px; height: 5px; border-radius: 50%; background-color: #059669;"></span>Live</span>
-              </div>
-              <div style="font-size: 11px; color: #64748B; margin-top: 2px;">Trade in Gold, Silver, Crude, Natural Gas on MCX</div>
-            </div>
-          </div>
-          <i data-lucide="chevron-right" style="width: 16px; height: 16px; color: #EA580C;"></i>
-        </div>
-      </div>
-
-      <!-- Section: Build your Wealth -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="section-title">Build your Wealth</div>
-        <div class="grid-container">
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/safe-investment.png" width="30" alt="Mutual Funds"></div>
-            <div class="grid-label">Mutual Funds</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/bullish.png" width="30" alt="ETFs"></div>
-            <div class="grid-label">ETFs</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/rental.png" width="30" alt="Rent Stocks"></div>
-            <div class="grid-label">Rent Stocks</div>
-          </div>
-          <div class="grid-item">
-            <div class="grid-icon"><img src="https://img.icons8.com/color/48/safe-box.png" width="30" alt="Gold Vault"></div>
-            <div class="grid-label">Gold Vault</div>
-          </div>
-        </div>
-
-        <div style="display: flex; flex-direction: column; gap: 8px;">
-          <div class="live-banner" style="padding: 10px 14px;">
-            <div style="display: flex; align-items: center; gap: 8px;">
-              <span>🇺🇸</span>
-              <span style="font-size: 13px; font-weight: 600; color: #1E293B;">Invest in US Stocks & ETFs</span>
-              <span style="background-color: #FEF3C7; color: #D97706; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 4px;">★ New</span>
-            </div>
-            <i data-lucide="chevron-right" style="width: 16px; height: 16px; color: #94A3B8;"></i>
-          </div>
-          <div class="live-banner" style="padding: 10px 14px;">
-            <div style="display: flex; align-items: center; gap: 8px;">
-              <span>💎</span>
-              <span style="font-size: 13px; font-weight: 600; color: #1E293B;">Invest in SIFs</span>
-              <span style="background-color: #FEF3C7; color: #D97706; font-size: 9px; font-weight: 700; padding: 1px 5px; border-radius: 4px;">★ New</span>
-            </div>
-            <i data-lucide="chevron-right" style="width: 16px; height: 16px; color: #94A3B8;"></i>
-          </div>
-        </div>
-      </div>
-
-      <!-- Section: Exchange Data delayed notice -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="delayed-data-box">
-          <div class="delayed-left">
-            <span class="slow-badge">SLOW</span>
-            <div>
-              <div style="font-size: 13px; font-weight: 700; color: #1E293B;">Exchange Data is Delayed</div>
-              <div style="font-size: 11px; color: #64748B; margin-top: 1px;">For real-time data, please open an account on Dhan</div>
-            </div>
-          </div>
-          <i data-lucide="chevron-right" style="width: 16px; height: 16px; color: #D97706;"></i>
-        </div>
-      </div>
-
-      <!-- Section: More on Markets with New Upsurge Card -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="section-title">More on Markets</div>
-        <div class="horizontal-scroll">
-          <div class="market-card">
-            <div class="market-card-left">
-              <span style="background-color: #EFF6FF; color: #2563EB; font-size: 9px; font-weight: 800; padding: 2px 5px; border-radius: 4px;">IPO</span>
-              <span>IPOs</span>
-            </div>
-            <i data-lucide="chevron-right" style="width: 14px; height: 14px; color: #3B82F6;"></i>
-          </div>
-
-          <div class="market-card">
-            <div class="market-card-left">
-              <span style="background-color: #FAF5FF; color: #9333EA; font-size: 9px; font-weight: 800; padding: 2px 5px; border-radius: 4px;">NCD</span>
-              <span>NCD IPOs</span>
-            </div>
-            <i data-lucide="chevron-right" style="width: 14px; height: 14px; color: #8B5CF6;"></i>
-          </div>
-
-          <div class="market-card">
-            <div class="market-card-left">
-              <i data-lucide="trending-up" style="width: 16px; height: 16px; color: #10B981;"></i>
-              <span>All Indices</span>
-            </div>
-          </div>
-
-          <!-- NEW ADDITION: Upsurge Learning Card -->
-          <div class="market-card upsurge-market-card" onclick="openUpsurgeOnboarding()">
-            <span class="upsurge-badge">NEW</span>
-            <div class="market-card-left">
-              <i data-lucide="graduation-cap" style="width: 16px; height: 16px; color: #059669;"></i>
-              <div>
-                <span style="font-weight: 700; color: #064E3B; display: block;">Upsurge Learning</span>
-                <span style="font-size: 9px; color: #059669; font-weight: 500;">Courses & Webinars</span>
-              </div>
-            </div>
-            <i data-lucide="chevron-right" style="width: 14px; height: 14px; color: #059669;"></i>
-          </div>
-        </div>
-      </div>
-
-      <!-- Section: Quick Access -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="section-title">Quick Access</div>
-        <div class="quick-access-grid">
-          <div class="quick-card">
-            <div style="display: flex; align-items: flex-start; gap: 10px;">
-              <span style="font-size: 20px;">🚨</span>
-              <div>
-                <div style="font-size: 13px; font-weight: 700; color: #1E293B;">Price Alerts</div>
-                <div style="font-size: 11px; color: #64748B; margin-top: 2px;">Set upto 250 price alerts</div>
-              </div>
-            </div>
-          </div>
-          <div class="quick-card">
-            <div style="display: flex; align-items: flex-start; gap: 10px;">
-              <span style="font-size: 20px;">🦁</span>
-              <div>
-                <div style="font-size: 13px; font-weight: 700; color: #1E293B;">Trader Controls</div>
-                <div style="font-size: 11px; color: #64748B; margin-top: 2px;">Manage your Risk</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Section: Feature Carousel with New Upsurge Banner -->
-      <div class="section-container" style="padding-top: 0;">
-        <div class="carousel-container">
-          <!-- Slide 1: NEW Upsurge Ecosystem -->
-          <div class="carousel-slide upsurge-banner" onclick="openUpsurgeOnboarding()">
-            <div class="carousel-top-badge">
-              <i data-lucide="graduation-cap" style
+      <!-- Invest / Trade -->
+      <div class="section-container" style="padding-top: 0
